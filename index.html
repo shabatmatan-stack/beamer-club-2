@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW 3 Series | 2026 330i xDrive Base Model Showcase</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Jura:wght@400;600;700&family=Share+Tech+Mono&display=swap');
+
+        :root {
+            --bg-color: #050505;
+            --border-color: #222222;
+            --accent-color: #d4af37; /* Metallic Gold/Bronze */
+            --text-primary: #ffffff;
+            --text-secondary: #888888;
+            --font-heading: 'Jura', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --font-tech: 'Share Tech Mono', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Top Non-Clickable Labels */
+        header {
+            border-bottom: 1px solid var(--border-color);
+            background-color: rgba(5, 5, 5, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-text {
+            color: var(--accent-color);
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .label-box {
+            display: flex;
+            gap: 40px;
+        }
+
+        .info-label {
+            color: var(--text-secondary);
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 5px 0;
+            position: relative;
+        }
+
+        /* Ambient glowing effects */
+        .ambient-glow {
+            position: absolute;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--accent-color), transparent);
+            bottom: 0;
+            opacity: 0.3;
+        }
+
+        /* Main Car Showcase Area */
+        .showcase-container {
+            position: relative;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Simplified Car Picture Frame */
+        .car-visualization {
+            width: 90%;
+            max-width: 1000px;
+            aspect-ratio: 16 / 9;
+            background: radial-gradient(circle at center, #1a1a1a 0%, transparent 70%);
+            position: relative;
+            border-radius: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .car-image {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            opacity: 0.95;
+            filter: grayscale(100%) contrast(110%);
+        }
+
+        .car-caption {
+            font-family: var(--font-tech);
+            color: var(--accent-color);
+            font-size: 1rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 30px;
+            border-top: 1px dashed var(--border-color);
+            padding-top: 15px;
+            width: 90%;
+            text-align: center;
+        }
+
+        /* Technical Data Footer */
+        footer {
+            border-top: 1px solid var(--border-color);
+            padding: 40px 20px;
+            background-color: var(--panel-bg);
+            margin-top: 40px;
+        }
+
+        .footer-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .footer-info {
+            font-family: var(--font-tech);
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .footer-accent {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo-box">
+                <span class="logo-text">BMW</span>
+            </div>
+            <div class="label-box">
+                <span class="info-label">Base Model Showcase</span>
+                <span class="info-label">B48 Drivetrain</span>
+                <span class="info-label">xDrive System</span>
+            </div>
+        </nav>
+        <div class="ambient-glow"></div>
+    </header>
+
+    <main>
+        <section class="showcase-container">
+            <div class="car-visualization">
+                <!-- IMPORTANT: You must find a picture, name it `base-330i.jpg`, and upload it.
+                     This placeholder text will show if the image cannot be loaded. -->
+                <img src="base-330i.jpg" alt="A centered static picture of the base 2026 BMW 330i xDrive." class="car-image">
+            </div>
+            <p class="car-caption">2026 BMW 330i xDrive | Base Specification | Pure Technical Purity</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-info">
+                <span>© 2026 BMW GROUP | DIGITAL EXPERIENCE UNIT</span>
+            </div>
+            <div class="footer-info" style="text-align: right;">
+                <span class="footer-accent">330i xDRIVE - PURE VISUAL SHOWCASE</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
